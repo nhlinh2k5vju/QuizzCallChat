@@ -42,7 +42,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
       setLoading(true);
       console.log("[CLIENT] Fetching users...");
 
-      const response = await axios.get("http://localhost:5000/api/users", {
+      const response = await axios.get("https://backend-1014479272710.asia-southeast1.run.app/api/users", {
         headers: {
           Authorization: `Bearer ${token}`,
           "user-id": userId,
@@ -77,7 +77,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
   const fetchUserDetails = async (targetUserId) => {
     try {
       const response = await axios.get(
-        `http://localhost:5000/api/users/${targetUserId}`,
+        `https://backend-1014479272710.asia-southeast1.run.app/api/users/${targetUserId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -137,7 +137,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
   const handleUpdateUser = async () => {
     try {
       await axios.put(
-        `http://localhost:5000/api/users/${selectedUser}`,
+        `https://backend-1014479272710.asia-southeast1.run.app/api/users/${selectedUser}`,
         formData,
         {
           headers: {
@@ -189,7 +189,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
 
     try {
       await axios.put(
-        `http://localhost:5000/api/users/${selectedUser}/reset-password`,
+        `https://backend-1014479272710.asia-southeast1.run.app/api/users/${selectedUser}/reset-password`,
         { newPassword: passwordData.newPassword },
         {
           headers: {
@@ -219,7 +219,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
       console.log(`[CLIENT] Updating user ${targetUserId} to role: ${role}`);
 
       const response = await axios.put(
-        `http://localhost:5000/api/users/${targetUserId}/role`,
+        `https://backend-1014479272710.asia-southeast1.run.app/api/users/${targetUserId}/role`,
         { role },
         {
           headers: {
@@ -256,7 +256,7 @@ const AdminChannelManager = ({ activeAdminTab, isCollapsed }) => {
     }
 
     try {
-      await axios.delete(`http://localhost:5000/api/users/${targetUserId}`, {
+      await axios.delete(`https://backend-1014479272710.asia-southeast1.run.app/api/users/${targetUserId}`, {
         headers: {
           Authorization: `Bearer ${token}`,
           "user-id": userId,

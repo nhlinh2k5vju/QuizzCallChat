@@ -11,7 +11,8 @@ import QuizMaker from "./QuizMaker";
 import geminiService from "../services/geminiService";
 
 const cookies = new Cookies();
-const API_URL = "http://localhost:5000";
+// const API_URL = "https://backend-1014479272710.asia-southeast1.run.app";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
 
 const ChannelQuizView = ({ userRole }) => {
   const { channel } = useChatContext();

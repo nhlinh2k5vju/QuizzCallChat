@@ -194,7 +194,7 @@ export default function Profile({ activeProfileTab, onBack, isCollapsed }) {
       });
 
       // Call API to update profile
-      const response = await fetch("http://localhost:5000/api/profile", {
+      const response = await fetch("https://backend-1014479272710.asia-southeast1.run.app/api/profile", {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -336,7 +336,7 @@ export default function Profile({ activeProfileTab, onBack, isCollapsed }) {
 
       // Call API to change password
       const response = await fetch(
-        "http://localhost:5000/api/change-password",
+        "https://backend-1014479272710.asia-southeast1.run.app/api/change-password",
         {
           method: "PUT",
           headers: {

@@ -2,7 +2,7 @@ import axios from "axios";
 import Cookies from "universal-cookie";
 
 const cookies = new Cookies();
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+const API_URL = process.env.REACT_APP_API_URL || "https://backend-1014479272710.asia-southeast1.run.app";
 
 const getAuthHeaders = () => {
   const token = cookies.get("token");

@@ -5,7 +5,7 @@ import "./QuizDashboard.css";
 import QuizMaker from "./QuizMaker";
 
 const cookies = new Cookies();
-const API_URL = "http://localhost:5000";
+const API_URL = "https://backend-1014479272710.asia-southeast1.run.app";
 
 const QuizDashboard = ({ userRole, isCollapsed }) => {
   const [activeTab, setActiveTab] = useState(

@@ -48,7 +48,9 @@ const Auth = () => {
     }
 
     try {
-      const URL = "http://localhost:5000/auth";
+      // const URL = "https://backend-1014479272710.asia-southeast1.run.app/auth";
+      const API_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+      const URL = `${API_URL}/auth`;
 
       const {
         data: { token, userId, fullName, phoneNumber, avatarURL, role },

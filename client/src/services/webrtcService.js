@@ -26,7 +26,7 @@ class WebRTCService {
   }
 
   // Initialize socket connection
-  connect(serverUrl = "http://localhost:5000") {
+  connect(serverUrl = "https://backend-1014479272710.asia-southeast1.run.app") {
     if (this.socket) return;
 
     this.socket = io(serverUrl);

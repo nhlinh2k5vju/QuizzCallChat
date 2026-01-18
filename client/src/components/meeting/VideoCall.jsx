@@ -25,7 +25,7 @@ const VideoCall = ({ channel, onClose, currentUser }) => {
   const initializeCall = async () => {
     try {
       // Connect to signaling server
-      webrtcService.connect("http://localhost:5000");
+      webrtcService.connect("https://backend-1014479272710.asia-southeast1.run.app");
 
       // Setup callbacks
       webrtcService.onRemoteStream = handleRemoteStream;
